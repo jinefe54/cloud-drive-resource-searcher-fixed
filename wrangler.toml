@@ -1,0 +1,4 @@
+# Cloudflare Pages 配置（让 Cloudflare 知道：网页在 dist 目录，后端在 functions 目录）
+name = "pan-search"
+pages_build_output_dir = "./dist"
+compatibility_date = "2024-11-01"
